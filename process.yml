@@ -1,0 +1,7 @@
+apps:
+  - script: noname-server.cjs
+    name: 'main-game'
+    args:
+      - --port=80
+  - script: server.js
+    name: 'game-lobby'
