@@ -1,5 +1,6 @@
 export default {
 	gz_caocao: "曹操",
+	gz_gaoyuan: "高远",
 	gz_simayi: "司马懿",
 	gz_xiahoudun: "夏侯惇",
 	gz_zhangliao: "张辽",

@@ -10,6 +10,15 @@ export default {
 		skills: ["gz_jianxiong"],
 		dieAudios: ["caocao"],
 	}),
+	gz_gaoyuan: new Character({
+		sex: "male",
+		group: "wei",
+		hp: 4,
+		maxHp: 4,
+		hujia: 0,
+		skills: ["gz_jianxiong"],
+		dieAudios: ["caocao"],
+	}),
 	gz_simayi: new Character({
 		sex: "male",
 		group: "wei",
@@ -533,6 +542,7 @@ export default {
 
 export const intro = {
 	gz_caocao: "魏武帝曹操，字孟德，小名阿瞒、吉利，沛国谯人。精兵法，善诗歌，乃治世之能臣，乱世之奸雄也。",
+	gz_gaoyuan: "高远，呆杯一个，一个呆杯。",
 	gz_simayi: "晋宣帝，字仲达，河内温人。曾任职过曹魏的大都督，太尉，太傅。少有奇节，聪明多大略，博学洽闻，伏膺儒教，世之鬼才也。",
 	gz_xiahoudun: "字元让，沛国谯人。有拔矢啖睛之勇，性格勇猛刚烈。",
 	gz_zhangliao: "字文远，魏雁门马邑人。官至前将军、征东将军、晋阳侯。武功高强，又谋略过人，多次建立奇功，以800人突袭孙权十万大军，皆望风披靡。",
